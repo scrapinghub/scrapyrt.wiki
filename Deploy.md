@@ -14,7 +14,8 @@ scrapy==1.0.4
 
 Then, scrapyrt installation is slightly more hacky, as it's not available as a pypi package. 
 You need to create a custom `bin/post_compile` file with : 
-```
+
+```bash
 cd /tmp/ && curl https://codeload.github.com/scrapinghub/scrapyrt/tar.gz/master | tar xz
 cd scrapyrt-master && python setup.py -q install
 ```
